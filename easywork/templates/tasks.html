@@ -1,0 +1,11 @@
+<h2>Add Task</h2>
+
+<form method="POST">
+<input name="title">
+<input name="reward">
+<button>Add</button>
+</form>
+
+{% for t in tasks %}
+<p>{{t}}</p>
+{% endfor %}

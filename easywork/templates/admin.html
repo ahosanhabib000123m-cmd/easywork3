@@ -1,0 +1,16 @@
+<h1>Admin Panel</h1>
+
+<h3>Users</h3>
+{% for u in users %}
+<p>{{u}}</p>
+{% endfor %}
+
+<h3>Tasks</h3>
+{% for t in tasks %}
+<p>{{t}}</p>
+{% endfor %}
+
+<h3>Withdraws</h3>
+{% for w in withdraws %}
+<p>{{w}} <a href="/approve/{{w[0]}}">Approve</a></p>
+{% endfor %}
